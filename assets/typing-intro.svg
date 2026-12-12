@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 920 56" width="100%" role="img" aria-label="Full-Stack Software Developer | Mobile Application Engineer | Backend Developer | API &amp; Real-Time Architect | Database &amp; Cloud Engineer">
+  <title>Anurag Tiwari — Full-Stack Engineering Roles</title>
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#131924"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.5"/>
+      <stop offset="35%" stop-color="#58A6FF" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#A371F7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .prompt { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 14.5px; font-weight: 700; }
+    .typed { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 16px; font-weight: 600; letter-spacing: 0.2px; }
+    .badge { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #8B949E; }
+  </style>
+
+  <rect x="1" y="1" width="918" height="54" rx="13" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.3"/>
+
+  <!-- Window Controls -->
+  <circle cx="26" cy="28" r="4.5" fill="#FF5F56" opacity="0.85"/>
+  <circle cx="42" cy="28" r="4.5" fill="#FFBD2E" opacity="0.85"/>
+  <circle cx="58" cy="28" r="4.5" fill="#27C93F" opacity="0.85"/>
+
+  <!-- Prompt Prefix -->
+  <text x="80" y="33" class="prompt">
+    <tspan fill="#3FB950">anurag</tspan><tspan fill="#8B949E">@</tspan><tspan fill="#58A6FF">fullstack</tspan><tspan fill="#8B949E">:~$</tspan>
+  </text>
+
+  <!-- Animated Typing Roles (Self-hosted SMIL, static fallback on t0) -->
+  <path id="t0" d="M 262,33 h 568">
+    <animate id="a0" attributeName="d" begin="0s;a5.end" dur="3600ms" fill="remove"
+      values="M 262,33 h 0 ; M 262,33 h 568 ; M 262,33 h 568 ; M 262,33 h 0" keyTimes="0;0.55;0.84;1"/>
+  </path>
+  <text class="typed" fill="#00D9FF">
+    <textPath xlink:href="#t0">Full-Stack Software Developer</textPath>
+  </text>
+
+  <path id="t1">
+    <animate id="a1" attributeName="d" begin="a0.end" dur="3600ms" fill="remove"
+      values="M 262,33 h 0 ; M 262,33 h 568 ; M 262,33 h 568 ; M 262,33 h 0" keyTimes="0;0.55;0.84;1"/>
+  </path>
+  <text class="typed" fill="#58A6FF">
+    <textPath xlink:href="#t1">Mobile Application Engineer · Flutter | Android | iOS</textPath>
+  </text>
+
+  <path id="t2">
+    <animate id="a2" attributeName="d" begin="a1.end" dur="3600ms" fill="remove"
+      values="M 262,33 h 0 ; M 262,33 h 568 ; M 262,33 h 568 ; M 262,33 h 0" keyTimes="0;0.55;0.84;1"/>
+  </path>
+  <text class="typed" fill="#3FB950">
+    <textPath xlink:href="#t2">Backend Developer · Python | Django | Node.js | Express</textPath>
+  </text>
+
+  <path id="t3">
+    <animate id="a3" attributeName="d" begin="a2.end" dur="3600ms" fill="remove"
+      values="M 262,33 h 0 ; M 262,33 h 568 ; M 262,33 h 568 ; M 262,33 h 0" keyTimes="0;0.55;0.84;1"/>
+  </path>
+  <text class="typed" fill="#A371F7">
+    <textPath xlink:href="#t3">API &amp; Real-Time Systems · REST | Socket.IO | WebRTC</textPath>
+  </text>
+
+  <path id="t4">
+    <animate id="a4" attributeName="d" begin="a3.end" dur="3600ms" fill="remove"
+      values="M 262,33 h 0 ; M 262,33 h 568 ; M 262,33 h 568 ; M 262,33 h 0" keyTimes="0;0.55;0.84;1"/>
+  </path>
+  <text class="typed" fill="#00D9FF">
+    <textPath xlink:href="#t4">Database &amp; Cloud · MongoDB | MySQL | Firebase | SQLite</textPath>
+  </text>
+
+  <path id="t5">
+    <animate id="a5" attributeName="d" begin="a4.end" dur="3600ms" fill="remove"
+      values="M 262,33 h 0 ; M 262,33 h 568 ; M 262,33 h 568 ; M 262,33 h 0" keyTimes="0;0.55;0.84;1"/>
+  </path>
+  <text class="typed" fill="#58A6FF">
+    <textPath xlink:href="#t5">End-to-End Product Builder · Clean &amp; Scalable Code</textPath>
+  </text>
+
+  <!-- Right Live Badge -->
+  <g transform="translate(840, 28)">
+    <rect x="0" y="-12" width="64" height="24" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="12" y="4" class="badge">LIVE</text>
+    <rect x="48" y="-6" width="5" height="12" rx="1" fill="#3FB950">
+      <animate attributeName="opacity" values="1;0;1" dur="0.95s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

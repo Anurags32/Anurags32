@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="100%" role="img" aria-label="Anurag Tiwari — Full-Stack Software Developer building scalable mobile apps, backend APIs, and modern web systems">
+  <title>Anurag Tiwari — Profile Footer</title>
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C14"/>
+      <stop offset="50%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#110E21"/>
+    </linearGradient>
+    <linearGradient id="fBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.65"/>
+      <stop offset="35%" stop-color="#58A6FF" stop-opacity="0.6"/>
+      <stop offset="70%" stop-color="#A371F7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="waveA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#A371F7" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="waveB" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A371F7" stop-opacity="0.14"/>
+    </linearGradient>
+    <clipPath id="fClip"><rect width="1200" height="140" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    .f-quote { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 600; fill: #E6EDF3; letter-spacing: 0.3px; }
+    .f-sub { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; fill: #8B949E; }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="140" fill="url(#fBg)"/>
+
+    <path d="M0,96 Q300,66 600,96 T1200,96 L1200,140 L0,140 Z" fill="url(#waveA)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,96 Q300,66 600,96 T1200,96 L1200,140 L0,140 Z;
+                M0,104 Q300,126 600,90 T1200,104 L1200,140 L0,140 Z;
+                M0,96 Q300,66 600,96 T1200,96 L1200,140 L0,140 Z"/>
+    </path>
+    <path d="M0,108 Q300,130 600,102 T1200,108 L1200,140 L0,140 Z" fill="url(#waveB)">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite"
+        values="M0,108 Q300,130 600,102 T1200,108 L1200,140 L0,140 Z;
+                M0,94 Q300,72 600,106 T1200,94 L1200,140 L0,140 Z;
+                M0,108 Q300,130 600,102 T1200,108 L1200,140 L0,140 Z"/>
+    </path>
+
+    <circle cx="110" cy="36" r="2.2" fill="#00D9FF"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="240" cy="64" r="1.8" fill="#3FB950"><animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="960" cy="58" r="1.8" fill="#58A6FF"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="1090" cy="34" r="2.2" fill="#A371F7"><animate attributeName="opacity" values="0.25;0.95;0.25" dur="2.6s" repeatCount="indefinite"/></circle>
+
+    <text x="600" y="54" class="f-quote" text-anchor="middle">
+      Building scalable digital experiences, powerful backend systems &amp; cross-platform apps.
+    </text>
+    <text x="600" y="84" class="f-sub" text-anchor="middle">
+      ANURAG TIWARI  ·  FULL-STACK SOFTWARE DEVELOPER  ·  @ANURAGS32
+    </text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="138.5" rx="17.5" fill="none" stroke="url(#fBorder)" stroke-width="1.4"/>
+  </g>
+</svg>

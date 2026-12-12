@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 360" width="100%" role="img" aria-label="Anurag Tiwari — Full-Stack Software Developer: Mobile, Backend, APIs, Cloud, and Database">
+  <title>Anurag Tiwari — Full-Stack Software Developer</title>
+  <defs>
+    <!-- Deep obsidian canvas -->
+    <linearGradient id="bgCanvas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A10"/>
+      <stop offset="45%" stop-color="#0D1117"/>
+      <stop offset="80%" stop-color="#110E22"/>
+      <stop offset="100%" stop-color="#080D15"/>
+    </linearGradient>
+
+    <!-- Outer frame neon border -->
+    <linearGradient id="frameBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.75"/>
+      <stop offset="35%" stop-color="#58A6FF" stop-opacity="0.6"/>
+      <stop offset="70%" stop-color="#A371F7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <!-- Center glassmorphic command card -->
+    <linearGradient id="cardGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151C28" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#A371F7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <!-- Liquid shimmer gradient for Name -->
+    <linearGradient id="nameShimmer" x1="0%" y1="0%" x2="220%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="22%" stop-color="#58A6FF"/>
+      <stop offset="48%" stop-color="#A371F7"/>
+      <stop offset="72%" stop-color="#3FB950"/>
+      <stop offset="100%" stop-color="#00D9FF"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0; 1 0; -1 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Laser sweep beams -->
+    <linearGradient id="laserTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#00D9FF" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#A371F7" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#A371F7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="laserBot" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#3FB950" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#58A6FF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Satellite badge fill -->
+    <linearGradient id="satFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161E2C" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <!-- Bottom pillar pill fills -->
+    <linearGradient id="pCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.22"/><stop offset="100%" stop-color="#00D9FF" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="pGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.22"/><stop offset="100%" stop-color="#3FB950" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="pPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A371F7" stop-opacity="0.22"/><stop offset="100%" stop-color="#A371F7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="pBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.22"/><stop offset="100%" stop-color="#58A6FF" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <!-- Tech Grid Pattern -->
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#58A6FF" stroke-width="0.6" stroke-opacity="0.07"/>
+      <circle cx="0" cy="0" r="1" fill="#00D9FF" fill-opacity="0.14"/>
+    </pattern>
+
+    <!-- Glow Filters -->
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="particleGlow" x="-140%" y="-140%" width="380%" height="380%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="titleGlow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <!-- Conduit Motion Paths -->
+    <path id="hl1" d="M 156,74 C 204,74 220,118 258,128"/>
+    <path id="hl2" d="M 156,144 L 258,158"/>
+    <path id="hl3" d="M 156,214 L 258,202"/>
+    <path id="hl4" d="M 156,284 C 204,284 220,242 258,232"/>
+
+    <path id="hr1" d="M 942,128 C 980,118 996,74 1044,74"/>
+    <path id="hr2" d="M 942,158 L 1044,144"/>
+    <path id="hr3" d="M 942,202 L 1044,214"/>
+    <path id="hr4" d="M 942,232 C 980,242 996,284 1044,284"/>
+
+    <clipPath id="outerClip"><rect width="1200" height="360" rx="22"/></clipPath>
+  </defs>
+
+  <style>
+    .hero-name { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 46px; font-weight: 800; letter-spacing: 5.5px; }
+    .hero-role { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 3px; fill: #E6EDF3; }
+    .hero-domains { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 12px; font-weight: 700; letter-spacing: 1.6px; fill: #00D9FF; }
+    .hero-tagline { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 400; fill: #8B949E; }
+    .status-text { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.4px; fill: #E6EDF3; }
+    .sat-lbl { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #E6EDF3; }
+    .pill-text { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #E6EDF3; }
+  </style>
+
+  <g clip-path="url(#outerClip)">
+    <!-- Canvas & Grid -->
+    <rect width="1200" height="360" fill="url(#bgCanvas)"/>
+    <rect width="1200" height="360" fill="url(#techGrid)"/>
+
+    <!-- Breathing Ambient Nebula Glows -->
+    <circle cx="150" cy="90" r="155" fill="#00D9FF" opacity="0.14" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="0.10;0.20;0.10" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1050" cy="95" r="155" fill="#3FB950" opacity="0.13" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="0.09;0.19;0.09" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1030" cy="285" r="165" fill="#A371F7" opacity="0.15" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="0.11;0.22;0.11" dur="6.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="180" cy="285" r="155" fill="#58A6FF" opacity="0.14" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="0.09;0.19;0.09" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- ═══ LEFT WING: CLIENT, MOBILE & API NETWORK NODES ═══ -->
+    <!-- Vertical mesh link -->
+    <path d="M 94,90 L 94,268" stroke="#58A6FF" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+
+    <!-- Glowing conduits -->
+    <g fill="none" stroke-width="1.4" stroke-linecap="round">
+      <use xlink:href="#hl1" stroke="#00D9FF" stroke-opacity="0.55"/>
+      <use xlink:href="#hl2" stroke="#58A6FF" stroke-opacity="0.55"/>
+      <use xlink:href="#hl3" stroke="#FFCA28" stroke-opacity="0.48"/>
+      <use xlink:href="#hl4" stroke="#A371F7" stroke-opacity="0.55"/>
+    </g>
+
+    <!-- Left satellite nodes (x: 24..156, w=132, h=34) -->
+    <g transform="translate(24, 57)">
+      <rect width="132" height="34" rx="10" fill="url(#satFill)" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.2"/>
+      <circle cx="16" cy="17" r="3.5" fill="#00D9FF"/>
+      <text x="29" y="21" class="sat-lbl">Flutter · Dart</text>
+    </g>
+    <g transform="translate(24, 127)">
+      <rect width="132" height="34" rx="10" fill="url(#satFill)" stroke="#58A6FF" stroke-opacity="0.55" stroke-width="1.2"/>
+      <circle cx="16" cy="17" r="3.5" fill="#58A6FF"/>
+      <text x="29" y="21" class="sat-lbl">JS · TS · Web</text>
+    </g>
+    <g transform="translate(24, 197)">
+      <rect width="132" height="34" rx="10" fill="url(#satFill)" stroke="#FFCA28" stroke-opacity="0.5" stroke-width="1.2"/>
+      <circle cx="16" cy="17" r="3.5" fill="#FFCA28"/>
+      <text x="29" y="21" class="sat-lbl">Firebase</text>
+    </g>
+    <g transform="translate(24, 267)">
+      <rect width="132" height="34" rx="10" fill="url(#satFill)" stroke="#A371F7" stroke-opacity="0.55" stroke-width="1.2"/>
+      <circle cx="16" cy="17" r="3.5" fill="#A371F7"/>
+      <text x="29" y="21" class="sat-lbl">REST · WebRTC</text>
+    </g>
+
+    <!-- Left Traveling Data Particles -->
+    <g filter="url(#particleGlow)">
+      <circle r="3" fill="#00D9FF"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath xlink:href="#hl1"/></animateMotion></circle>
+      <circle r="2.8" fill="#58A6FF"><animateMotion dur="2.9s" begin="0.7s" repeatCount="indefinite"><mpath xlink:href="#hl2"/></animateMotion></circle>
+      <circle r="2.8" fill="#FFCA28"><animateMotion dur="3.1s" begin="1.3s" repeatCount="indefinite"><mpath xlink:href="#hl3"/></animateMotion></circle>
+      <circle r="3" fill="#A371F7"><animateMotion dur="2.7s" begin="0.4s" repeatCount="indefinite"><mpath xlink:href="#hl4"/></animateMotion></circle>
+    </g>
+
+    <!-- ═══ RIGHT WING: BACKEND, DATABASE & CLOUD NODES ═══ -->
+    <path d="M 1106,90 L 1106,268" stroke="#3FB950" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+
+    <g fill="none" stroke-width="1.4" stroke-linecap="round">
+      <use xlink:href="#hr1" stroke="#3FB950" stroke-opacity="0.55"/>
+      <use xlink:href="#hr2" stroke="#00D9FF" stroke-opacity="0.55"/>
+      <use xlink:href="#hr3" stroke="#A371F7" stroke-opacity="0.55"/>
+      <use xlink:href="#hr4" stroke="#58A6FF" stroke-opacity="0.55"/>
+    </g>
+
+    <!-- Right satellite nodes (x: 1044..1176, w=132, h=34) -->
+    <g transform="translate(1044, 57)">
+      <rect width="132" height="34" rx="10" fill="url(#satFill)" stroke="#3FB950" stroke-opacity="0.55" stroke-width="1.2"/>
+      <circle cx="16" cy="17" r="3.5" fill="#3FB950"/>
+      <text x="29" y="21" class="sat-lbl">Python·Django</text>
+    </g>
+    <g transform="translate(1044, 127)">
+      <rect width="132" height="34" rx="10" fill="url(#satFill)" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.2"/>
+      <circle cx="16" cy="17" r="3.5" fill="#00D9FF"/>
+      <text x="29" y="21" class="sat-lbl">Node·Express</text>
+    </g>
+    <g transform="translate(1044, 197)">
+      <rect width="132" height="34" rx="10" fill="url(#satFill)" stroke="#A371F7" stroke-opacity="0.55" stroke-width="1.2"/>
+      <circle cx="16" cy="17" r="3.5" fill="#A371F7"/>
+      <text x="29" y="21" class="sat-lbl">Mongo · MySQL</text>
+    </g>
+    <g transform="translate(1044, 267)">
+      <rect width="132" height="34" rx="10" fill="url(#satFill)" stroke="#58A6FF" stroke-opacity="0.55" stroke-width="1.2"/>
+      <circle cx="16" cy="17" r="3.5" fill="#58A6FF"/>
+      <text x="29" y="21" class="sat-lbl">Git · Cloud</text>
+    </g>
+
+    <!-- Right Traveling Data Particles -->
+    <g filter="url(#particleGlow)">
+      <circle r="3" fill="#3FB950"><animateMotion dur="2.8s" begin="0.3s" repeatCount="indefinite"><mpath xlink:href="#hr1"/></animateMotion></circle>
+      <circle r="2.8" fill="#00D9FF"><animateMotion dur="2.5s" begin="0.9s" repeatCount="indefinite"><mpath xlink:href="#hr2"/></animateMotion></circle>
+      <circle r="2.8" fill="#A371F7"><animateMotion dur="3.0s" begin="1.4s" repeatCount="indefinite"><mpath xlink:href="#hr3"/></animateMotion></circle>
+      <circle r="3" fill="#58A6FF"><animateMotion dur="2.7s" begin="0.1s" repeatCount="indefinite"><mpath xlink:href="#hr4"/></animateMotion></circle>
+    </g>
+
+    <!-- ═══ CENTER GLASSMORPHIC COMMAND DECK (x: 258..942, w=684) ═══ -->
+    <rect x="258" y="22" width="684" height="316" rx="20" fill="url(#cardGlass)" stroke="url(#cardStroke)" stroke-width="1.4"/>
+
+    <!-- Animated Top & Bottom Precision Laser Edge Sweeps -->
+    <line x1="278" y1="22.8" x2="450" y2="22.8" stroke="url(#laserTop)" stroke-width="2.4" stroke-linecap="round">
+      <animate attributeName="x1" values="278;750;278" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="450;922;450" dur="5.2s" repeatCount="indefinite"/>
+    </line>
+    <line x1="750" y1="337.2" x2="922" y2="337.2" stroke="url(#laserBot)" stroke-width="2.4" stroke-linecap="round">
+      <animate attributeName="x1" values="750;278;750" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="922;450;922" dur="5.2s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- HUD Corner Brackets -->
+    <path d="M 274 44 L 274 34 L 286 34" stroke="#00D9FF" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M 926 44 L 926 34 L 914 34" stroke="#3FB950" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M 274 316 L 274 326 L 286 326" stroke="#58A6FF" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M 926 316 L 926 326 L 914 326" stroke="#A371F7" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+    <!-- Live Status Pill -->
+    <g transform="translate(600, 56)">
+      <rect x="-152" y="-13" width="304" height="26" rx="13" fill="#090D16" stroke="#30363D" stroke-width="1.1"/>
+      <circle cx="-132" cy="0" r="4" fill="#3FB950">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="3.5;5;3.5" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="8" y="3.8" class="status-text" text-anchor="middle">AVAILABLE FOR OPPORTUNITIES · INDIA</text>
+    </g>
+
+    <!-- Hero Name with Glow + Liquid Shimmer -->
+    <text x="600" y="128" class="hero-name" fill="#58A6FF" opacity="0.22" text-anchor="middle" filter="url(#titleGlow)">ANURAG TIWARI</text>
+    <text x="600" y="128" class="hero-name" fill="url(#nameShimmer)" text-anchor="middle">ANURAG TIWARI</text>
+
+    <!-- Main Professional Title -->
+    <text x="600" y="162" class="hero-role" text-anchor="middle">FULL-STACK SOFTWARE DEVELOPER</text>
+
+    <!-- Domain Line -->
+    <text x="600" y="188" class="hero-domains" text-anchor="middle">MOBILE  |  BACKEND  |  APIS  |  CLOUD  |  DATABASE</text>
+
+    <!-- Accent Gradient Hairline -->
+    <rect x="490" y="201" width="220" height="1.5" rx="1" fill="url(#frameBorder)" opacity="0.75"/>
+
+    <!-- Tagline -->
+    <text x="600" y="229" class="hero-tagline" text-anchor="middle">
+      Building scalable digital experiences, powerful backend systems &amp; cross-platform apps.
+    </text>
+
+    <!-- 4 Balanced Core Stack Pills (width=150 each, gap=12, total=636 centered in 684px card) -->
+    <g transform="translate(0, 284)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,-2; 0,2; 0,-2" dur="4.0s" repeatCount="indefinite"/>
+        <rect x="282" y="-17" width="150" height="34" rx="10" fill="url(#pCyan)" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.1"/>
+        <circle cx="298" cy="0" r="3" fill="#00D9FF"/>
+        <text x="364" y="3.8" class="pill-text" text-anchor="middle">Flutter · Dart</text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,2; 0,-2; 0,2" dur="4.4s" repeatCount="indefinite"/>
+        <rect x="444" y="-17" width="150" height="34" rx="10" fill="url(#pGreen)" stroke="#3FB950" stroke-opacity="0.55" stroke-width="1.1"/>
+        <circle cx="460" cy="0" r="3" fill="#3FB950"/>
+        <text x="526" y="3.8" class="pill-text" text-anchor="middle">Python · Django</text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,-2; 0,2; 0,-2" dur="4.2s" repeatCount="indefinite"/>
+        <rect x="606" y="-17" width="150" height="34" rx="10" fill="url(#pPurple)" stroke="#A371F7" stroke-opacity="0.55" stroke-width="1.1"/>
+        <circle cx="622" cy="0" r="3" fill="#A371F7"/>
+        <text x="688" y="3.8" class="pill-text" text-anchor="middle">Node · Express</text>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,2; 0,-2; 0,2" dur="4.6s" repeatCount="indefinite"/>
+        <rect x="768" y="-17" width="150" height="34" rx="10" fill="url(#pBlue)" stroke="#58A6FF" stroke-opacity="0.55" stroke-width="1.1"/>
+        <circle cx="784" cy="0" r="3" fill="#58A6FF"/>
+        <text x="850" y="3.8" class="pill-text" text-anchor="middle">Mongo · MySQL</text>
+      </g>
+    </g>
+
+    <!-- Outer Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="21.5" fill="none" stroke="url(#frameBorder)" stroke-width="1.5"/>
+  </g>
+</svg>

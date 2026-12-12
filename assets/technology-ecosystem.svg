@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 350" width="100%" role="img" aria-label="Backend Engineering Pipelines: Python to Django to REST API to Database to Mobile and Web Clients, and Node.js to Express.js to REST and Socket.IO API to MongoDB and MySQL to Mobile and Web Clients">
+  <title>Backend Engineering Architecture Pipelines</title>
+  <defs>
+    <linearGradient id="bBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B12"/>
+      <stop offset="50%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0F0D1E"/>
+    </linearGradient>
+    <linearGradient id="bFrame" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#A371F7" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="stageCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161E2C" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.96"/>
+    </linearGradient>
+    <pattern id="bGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#58A6FF" stroke-width="0.55" stroke-opacity="0.06"/>
+    </pattern>
+    <filter id="pGlow" x="-140%" y="-140%" width="380%" height="380%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <!-- Full horizontal flow paths for animated packets -->
+    <path id="pipe1" d="M 192,130 L 986,130"/>
+    <path id="pipe2" d="M 192,248 L 986,248"/>
+
+    <clipPath id="bClip"><rect width="1200" height="350" rx="20"/></clipPath>
+  </defs>
+
+  <style>
+    .hdr-t { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; fill: #E6EDF3; }
+    .hdr-s { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 10px; font-weight: 600; letter-spacing: 1.2px; fill: #8B949E; }
+    .st-k { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 9px; font-weight: 700; letter-spacing: 1.5px; fill: #8B949E; }
+    .nd-t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 700; fill: #E6EDF3; }
+    .nd-s { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 9.5px; font-weight: 500; fill: #8B949E; }
+    .foot { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 10px; font-weight: 500; fill: #8B949E; }
+  </style>
+
+  <g clip-path="url(#bClip)">
+    <rect width="1200" height="350" fill="url(#bBg)"/>
+    <rect width="1200" height="350" fill="url(#bGrid)"/>
+
+    <!-- Header bar -->
+    <rect width="1200" height="44" fill="#090D16" fill-opacity="0.9"/>
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#30363D" stroke-width="1"/>
+    <circle cx="28" cy="22" r="4" fill="#00D9FF">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="42" y="26" class="hdr-t">BACKEND ENGINEERING ARCHITECTURE // DUAL FULL-STACK PIPELINES</text>
+    <text x="1172" y="26" class="hdr-s" text-anchor="end">REQUEST → AUTH → BUSINESS LOGIC → STORAGE → CLIENT</text>
+
+    <!-- Column Stage Headers -->
+    <text x="132" y="74" class="st-k" text-anchor="middle">01 · RUNTIME</text>
+    <text x="366" y="74" class="st-k" text-anchor="middle">02 · FRAMEWORK</text>
+    <text x="600" y="74" class="st-k" text-anchor="middle">03 · API LAYER</text>
+    <text x="834" y="74" class="st-k" text-anchor="middle">04 · DATABASE</text>
+    <text x="1068" y="74" class="st-k" text-anchor="middle">05 · CLIENTS</text>
+
+    <!-- ═══ PIPELINE 1: PYTHON -> DJANGO -> REST API -> DATABASE -> CLIENTS (y=130) ═══ -->
+    <line x1="216" y1="130" x2="984" y2="130" stroke="#3FB950" stroke-opacity="0.22" stroke-width="4"/>
+    <line x1="216" y1="130" x2="984" y2="130" stroke="#3FB950" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="6 5"/>
+
+    <!-- Animated request & response particles on Pipeline 1 -->
+    <g filter="url(#pGlow)">
+      <circle r="4" fill="#3FB950"><animateMotion dur="4.2s" repeatCount="indefinite"><mpath xlink:href="#pipe1"/></animateMotion></circle>
+      <circle r="2.2" fill="#FFFFFF"><animateMotion dur="4.2s" repeatCount="indefinite"><mpath xlink:href="#pipe1"/></animateMotion></circle>
+      <circle r="3" fill="#00D9FF"><animateMotion dur="4.8s" keyPoints="1;0" keyTimes="0;1" calcMode="linear" begin="1.4s" repeatCount="indefinite"><mpath xlink:href="#pipe1"/></animateMotion></circle>
+    </g>
+
+    <!-- Pipeline 1 Nodes (w=172, h=66, centers: 132, 366, 600, 834, 1068) -->
+    <g transform="translate(46, 97)">
+      <rect width="172" height="66" rx="13" fill="url(#stageCard)" stroke="#3FB950" stroke-opacity="0.6" stroke-width="1.3"/>
+      <circle cx="20" cy="24" r="4" fill="#3FB950"/>
+      <text x="34" y="29" class="nd-t">Python</text>
+      <text x="20" y="49" class="nd-s">Backend · ORM · Logic</text>
+    </g>
+    <g transform="translate(280, 97)">
+      <rect width="172" height="66" rx="13" fill="url(#stageCard)" stroke="#3FB950" stroke-opacity="0.6" stroke-width="1.3"/>
+      <circle cx="20" cy="24" r="4" fill="#3FB950"/>
+      <text x="34" y="29" class="nd-t">Django</text>
+      <text x="20" y="49" class="nd-s">Views · Models · Auth</text>
+    </g>
+    <g transform="translate(514, 97)">
+      <rect width="172" height="66" rx="13" fill="url(#stageCard)" stroke="#00D9FF" stroke-opacity="0.6" stroke-width="1.3"/>
+      <circle cx="20" cy="24" r="4" fill="#00D9FF"/>
+      <text x="34" y="29" class="nd-t">REST API</text>
+      <text x="20" y="49" class="nd-s">JSON · CRUD · Errors</text>
+    </g>
+    <g transform="translate(748, 97)">
+      <rect width="172" height="66" rx="13" fill="url(#stageCard)" stroke="#58A6FF" stroke-opacity="0.6" stroke-width="1.3"/>
+      <circle cx="20" cy="24" r="4" fill="#58A6FF"/>
+      <text x="34" y="29" class="nd-t">Database</text>
+      <text x="20" y="49" class="nd-s">MySQL · Relational DB</text>
+    </g>
+    <g transform="translate(982, 97)">
+      <rect width="172" height="66" rx="13" fill="url(#stageCard)" stroke="#00D9FF" stroke-opacity="0.6" stroke-width="1.3"/>
+      <circle cx="20" cy="24" r="4" fill="#00D9FF"/>
+      <text x="34" y="29" class="nd-t">Mobile / Web</text>
+      <text x="20" y="49" class="nd-s">Flutter · Next.js</text>
+    </g>
+
+    <!-- ═══ PIPELINE 2: NODE.JS -> EXPRESS -> REST API -> MONGODB/MYSQL -> CLIENTS (y=248) ═══ -->
+    <line x1="216" y1="248" x2="984" y2="248" stroke="#A371F7" stroke-opacity="0.22" stroke-width="4"/>
+    <line x1="216" y1="248" x2="984" y2="248" stroke="#58A6FF" stroke-opacity="0.72" stroke-width="1.6" stroke-dasharray="6 5"/>
+
+    <!-- Animated request & response particles on Pipeline 2 -->
+    <g filter="url(#pGlow)">
+      <circle r="4" fill="#58A6FF"><animateMotion dur="3.8s" begin="0.5s" repeatCount="indefinite"><mpath xlink:href="#pipe2"/></animateMotion></circle>
+      <circle r="2.2" fill="#FFFFFF"><animateMotion dur="3.8s" begin="0.5s" repeatCount="indefinite"><mpath xlink:href="#pipe2"/></animateMotion></circle>
+      <circle r="3" fill="#A371F7"><animateMotion dur="4.4s" keyPoints="1;0" keyTimes="0;1" calcMode="linear" begin="1.8s" repeatCount="indefinite"><mpath xlink:href="#pipe2"/></animateMotion></circle>
+    </g>
+
+    <!-- Pipeline 2 Nodes -->
+    <g transform="translate(46, 215)">
+      <rect width="172" height="66" rx="13" fill="url(#stageCard)" stroke="#3FB950" stroke-opacity="0.6" stroke-width="1.3"/>
+      <circle cx="20" cy="24" r="4" fill="#3FB950"/>
+      <text x="34" y="29" class="nd-t">Node.js</text>
+      <text x="20" y="49" class="nd-s">Async Event Loop · JS</text>
+    </g>
+    <g transform="translate(280, 215)">
+      <rect width="172" height="66" rx="13" fill="url(#stageCard)" stroke="#58A6FF" stroke-opacity="0.6" stroke-width="1.3"/>
+      <circle cx="20" cy="24" r="4" fill="#58A6FF"/>
+      <text x="34" y="29" class="nd-t">Express.js</text>
+      <text x="20" y="49" class="nd-s">Routes · Middleware</text>
+    </g>
+    <g transform="translate(514, 215)">
+      <rect width="172" height="66" rx="13" fill="url(#stageCard)" stroke="#A371F7" stroke-opacity="0.6" stroke-width="1.3"/>
+      <circle cx="20" cy="24" r="4" fill="#A371F7"/>
+      <text x="34" y="29" class="nd-t">REST · WS API</text>
+      <text x="20" y="49" class="nd-s">JWT · Joi · Socket.IO</text>
+    </g>
+    <g transform="translate(748, 215)">
+      <rect width="172" height="66" rx="13" fill="url(#stageCard)" stroke="#A371F7" stroke-opacity="0.6" stroke-width="1.3"/>
+      <circle cx="20" cy="24" r="4" fill="#A371F7"/>
+      <text x="34" y="29" class="nd-t">Mongo · MySQL</text>
+      <text x="20" y="49" class="nd-s">Mongoose · Sequelize</text>
+    </g>
+    <g transform="translate(982, 215)">
+      <rect width="172" height="66" rx="13" fill="url(#stageCard)" stroke="#58A6FF" stroke-opacity="0.6" stroke-width="1.3"/>
+      <circle cx="20" cy="24" r="4" fill="#58A6FF"/>
+      <text x="34" y="29" class="nd-t">Mobile / Web</text>
+      <text x="20" y="49" class="nd-s">Flutter · React · Web</text>
+    </g>
+
+    <!-- Bottom Telemetry Strip -->
+    <rect x="0" y="310" width="1200" height="40" fill="#090D16" fill-opacity="0.9"/>
+    <line x1="0" y1="310" x2="1200" y2="310" stroke="#30363D" stroke-width="1"/>
+    <text x="600" y="334" class="foot" text-anchor="middle">
+      JWT &amp; Role-Based Auth  ·  Joi Validation &amp; Helmet Security  ·  Postman API Suites  ·  Firebase Admin &amp; Cloudinary  ·  Centralized Error Handling
+    </text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="348.5" rx="19.5" fill="none" stroke="url(#bFrame)" stroke-width="1.5"/>
+  </g>
+</svg>

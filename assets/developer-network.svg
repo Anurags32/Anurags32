@@ -1,0 +1,330 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 620" width="100%" role="img" aria-label="Anurag Tiwari Full-Stack Technology Network connecting central Software Developer node with 5 ecosystems: Mobile Development, Backend Development, Database and Storage, API and Integration, and Development and Infrastructure">
+  <title>Anurag Tiwari — Full-Stack Technology Network</title>
+  <defs>
+    <linearGradient id="nBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A10"/>
+      <stop offset="50%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#100D1E"/>
+    </linearGradient>
+    <linearGradient id="nFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.72"/>
+      <stop offset="35%" stop-color="#58A6FF" stop-opacity="0.58"/>
+      <stop offset="70%" stop-color="#A371F7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="clusterGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151D2B" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.96"/>
+    </linearGradient>
+    <radialGradient id="hubAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.32"/>
+      <stop offset="45%" stop-color="#A371F7" stop-opacity="0.16"/>
+      <stop offset="75%" stop-color="#3FB950" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scanLine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="nGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#58A6FF" stroke-width="0.6" stroke-opacity="0.065"/>
+      <circle cx="0" cy="0" r="1" fill="#00D9FF" fill-opacity="0.14"/>
+    </pattern>
+
+    <filter id="glowDot" x="-140%" y="-140%" width="380%" height="380%">
+      <feGaussianBlur stdDeviation="3.4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="coreBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="amb" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+
+    <!-- Primary Ecosystem Conduits -->
+    <!-- A. Mobile (364, 140) -> Hub (526, 218) -->
+    <path id="ecA" d="M 364,140 C 446,140 462,202 526,218"/>
+    <!-- B. Backend Hub (674, 218) -> (836, 140) -->
+    <path id="ecB" d="M 674,218 C 738,202 754,140 836,140"/>
+    <!-- C. Database (364, 344) -> Hub (526, 274) -->
+    <path id="ecC" d="M 364,344 C 446,344 462,290 526,274"/>
+    <!-- D. APIs Hub (674, 274) -> (836, 344) -->
+    <path id="ecD" d="M 674,274 C 738,290 754,344 836,344"/>
+    <!-- E. Dev & Infra Hub (600, 326) -> (600, 458) -->
+    <path id="ecE" d="M 600,326 L 600,458"/>
+
+    <!-- Cross-ecosystem architectural bridges -->
+    <path id="brAC" d="M 200,206 L 200,274"/>
+    <path id="brBD" d="M 1000,206 L 1000,274"/>
+    <path id="brCE" d="M 200,412 C 200,498 258,509 320,509"/>
+    <path id="brDE" d="M 1000,412 C 1000,498 942,509 880,509"/>
+
+    <clipPath id="nClip"><rect width="1200" height="620" rx="22"/></clipPath>
+  </defs>
+
+  <style>
+    .hud-l { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; fill: #E6EDF3; }
+    .hud-r { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 10px; font-weight: 600; letter-spacing: 1.2px; fill: #8B949E; }
+    .cl-hdr { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.4px; }
+    .cl-sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 10.5px; fill: #8B949E; }
+    .chip-t { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 10.5px; font-weight: 600; fill: #E6EDF3; }
+    .hub-n { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; font-weight: 800; letter-spacing: 1.8px; fill: #E6EDF3; }
+    .hub-r { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 9.5px; font-weight: 700; letter-spacing: 1.4px; fill: #00D9FF; }
+    .hub-m { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 8.5px; font-weight: 600; letter-spacing: 1.3px; fill: #8B949E; }
+    .foot-t { font-family: "JetBrains Mono", "SF Mono", "Fira Code", ui-monospace, Consolas, monospace; font-size: 10px; font-weight: 500; letter-spacing: 0.5px; fill: #8B949E; }
+  </style>
+
+  <g clip-path="url(#nClip)">
+    <rect width="1200" height="620" fill="url(#nBg)"/>
+    <rect width="1200" height="620" fill="url(#nGrid)"/>
+
+    <!-- Subtle Vertical Telemetry Sweep -->
+    <rect x="0" y="-80" width="1200" height="72" fill="url(#scanLine)">
+      <animate attributeName="y" values="-80;640;-80" dur="13s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Ambient Glows -->
+    <circle cx="195" cy="145" r="160" fill="#00D9FF" opacity="0.09" filter="url(#amb)"/>
+    <circle cx="1005" cy="145" r="160" fill="#3FB950" opacity="0.09" filter="url(#amb)"/>
+    <circle cx="195" cy="345" r="160" fill="#A371F7" opacity="0.09" filter="url(#amb)"/>
+    <circle cx="1005" cy="345" r="160" fill="#58A6FF" opacity="0.09" filter="url(#amb)"/>
+    <circle cx="600" cy="246" r="190" fill="url(#hubAura)">
+      <animate attributeName="r" values="175;208;175" dur="5.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- ═══ TOP HUD HEADER ═══ -->
+    <rect width="1200" height="44" fill="#090D16" fill-opacity="0.88"/>
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#30363D" stroke-width="1"/>
+    <circle cx="28" cy="22" r="4" fill="#3FB950">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.7s" repeatCount="indefinite"/>
+    </circle>
+    <text x="42" y="26" class="hud-l">FULL-STACK TECHNOLOGY NETWORK // END-TO-END SDLC ECOSYSTEM</text>
+    <text x="1172" y="26" class="hud-r" text-anchor="end">5 ECOSYSTEMS · BIDIRECTIONAL ARCHITECTURE</text>
+
+    <!-- ═══ SONAR PULSE RINGS FROM CORE HUB (600, 246) ═══ -->
+    <g fill="none" stroke-width="1.2">
+      <circle cx="600" cy="246" r="80" stroke="#00D9FF" opacity="0">
+        <animate attributeName="r" values="80;230" dur="5.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.32;0" dur="5.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="600" cy="246" r="80" stroke="#3FB950" opacity="0">
+        <animate attributeName="r" values="80;230" dur="5.4s" begin="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.30;0" dur="5.4s" begin="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="600" cy="246" r="80" stroke="#A371F7" opacity="0">
+        <animate attributeName="r" values="80;230" dur="5.4s" begin="3.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.30;0" dur="5.4s" begin="3.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- ═══ INTER-ECOSYSTEM MESH BRIDGES ═══ -->
+    <g fill="none" stroke-width="1.2" stroke-dasharray="4 5" opacity="0.32">
+      <use xlink:href="#brAC" stroke="#00D9FF"/>
+      <use xlink:href="#brBD" stroke="#3FB950"/>
+      <use xlink:href="#brCE" stroke="#A371F7"/>
+      <use xlink:href="#brDE" stroke="#58A6FF"/>
+    </g>
+
+    <!-- ═══ PRIMARY GLOWING CONDUITS ═══ -->
+    <g fill="none" stroke-width="5" opacity="0.14" stroke-linecap="round">
+      <use xlink:href="#ecA" stroke="#00D9FF"/>
+      <use xlink:href="#ecB" stroke="#3FB950"/>
+      <use xlink:href="#ecC" stroke="#A371F7"/>
+      <use xlink:href="#ecD" stroke="#58A6FF"/>
+      <use xlink:href="#ecE" stroke="#58A6FF"/>
+    </g>
+    <g fill="none" stroke-width="1.8" stroke-linecap="round">
+      <use xlink:href="#ecA" stroke="#00D9FF" stroke-opacity="0.8"/>
+      <use xlink:href="#ecB" stroke="#3FB950" stroke-opacity="0.8"/>
+      <use xlink:href="#ecC" stroke="#A371F7" stroke-opacity="0.8"/>
+      <use xlink:href="#ecD" stroke="#58A6FF" stroke-opacity="0.8"/>
+      <use xlink:href="#ecE" stroke="#00D9FF" stroke-opacity="0.75"/>
+    </g>
+
+    <!-- ═══ ANIMATED BIDIRECTIONAL LIGHT PARTICLES ═══ -->
+    <g filter="url(#glowDot)">
+      <!-- A <-> Hub -->
+      <circle r="3.8" fill="#00D9FF"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath xlink:href="#ecA"/></animateMotion></circle>
+      <circle r="2.2" fill="#FFFFFF"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath xlink:href="#ecA"/></animateMotion></circle>
+      <circle r="2.8" fill="#58A6FF"><animateMotion dur="3.4s" keyPoints="1;0" keyTimes="0;1" calcMode="linear" begin="1.2s" repeatCount="indefinite"><mpath xlink:href="#ecA"/></animateMotion></circle>
+
+      <!-- Hub <-> B -->
+      <circle r="3.8" fill="#3FB950"><animateMotion dur="2.7s" begin="0.3s" repeatCount="indefinite"><mpath xlink:href="#ecB"/></animateMotion></circle>
+      <circle r="2.2" fill="#FFFFFF"><animateMotion dur="2.7s" begin="0.3s" repeatCount="indefinite"><mpath xlink:href="#ecB"/></animateMotion></circle>
+      <circle r="2.8" fill="#00D9FF"><animateMotion dur="3.5s" keyPoints="1;0" keyTimes="0;1" calcMode="linear" begin="1.5s" repeatCount="indefinite"><mpath xlink:href="#ecB"/></animateMotion></circle>
+
+      <!-- C <-> Hub -->
+      <circle r="3.8" fill="#A371F7"><animateMotion dur="2.8s" begin="0.6s" repeatCount="indefinite"><mpath xlink:href="#ecC"/></animateMotion></circle>
+      <circle r="2.2" fill="#FFFFFF"><animateMotion dur="2.8s" begin="0.6s" repeatCount="indefinite"><mpath xlink:href="#ecC"/></animateMotion></circle>
+
+      <!-- Hub <-> D -->
+      <circle r="3.8" fill="#58A6FF"><animateMotion dur="2.5s" begin="0.9s" repeatCount="indefinite"><mpath xlink:href="#ecD"/></animateMotion></circle>
+      <circle r="2.2" fill="#FFFFFF"><animateMotion dur="2.5s" begin="0.9s" repeatCount="indefinite"><mpath xlink:href="#ecD"/></animateMotion></circle>
+      <circle r="2.8" fill="#A371F7"><animateMotion dur="3.3s" keyPoints="1;0" keyTimes="0;1" calcMode="linear" begin="0.4s" repeatCount="indefinite"><mpath xlink:href="#ecD"/></animateMotion></circle>
+
+      <!-- Hub <-> E -->
+      <circle r="3.6" fill="#00D9FF"><animateMotion dur="2.4s" begin="0.2s" repeatCount="indefinite"><mpath xlink:href="#ecE"/></animateMotion></circle>
+      <circle r="2.1" fill="#FFFFFF"><animateMotion dur="2.4s" begin="0.2s" repeatCount="indefinite"><mpath xlink:href="#ecE"/></animateMotion></circle>
+    </g>
+
+    <!-- ═══ CENTRAL NODE: ANURAG TIWARI — SOFTWARE DEVELOPER (600, 246) ═══ -->
+    <g transform="translate(600, 246)">
+      <circle r="102" fill="none" stroke="#58A6FF" stroke-opacity="0.28" stroke-width="1.3" stroke-dasharray="14 12 4 12">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="89" fill="none" stroke="#3FB950" stroke-opacity="0.34" stroke-width="1.4" stroke-dasharray="24 18 8 18">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="79" fill="#0B101B" stroke="url(#nFrame)" stroke-width="2.2" filter="url(#coreBlur)"/>
+      <circle r="72" fill="none" stroke="#58A6FF" stroke-opacity="0.16" stroke-width="1"/>
+
+      <!-- Full-Stack Architecture Emblem -->
+      <g transform="translate(0, -30)">
+        <animateTransform attributeName="transform" type="translate" values="0,-32; 0,-28; 0,-32" dur="3.6s" repeatCount="indefinite"/>
+        <!-- 3 stacked full-stack isometric layers -->
+        <polygon points="0,-16 20,-7 0,2 -20,-7" fill="#00D9FF" fill-opacity="0.25" stroke="#00D9FF" stroke-width="1.6"/>
+        <polyline points="-20,1 0,10 20,1" fill="none" stroke="#A371F7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline points="-20,9 0,18 20,9" fill="none" stroke="#3FB950" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <text x="0" y="10" class="hub-n" text-anchor="middle">ANURAG TIWARI</text>
+      <text x="0" y="27" class="hub-r" text-anchor="middle">SOFTWARE DEVELOPER</text>
+      <text x="0" y="44" class="hub-m" text-anchor="middle">FULL-STACK CORE</text>
+    </g>
+
+    <!-- ══════════════════════════════════════════════════════════════════ -->
+    <!-- A. MOBILE DEVELOPMENT (x: 36..364, y: 68..206, w=328, h=138)       -->
+    <!-- ══════════════════════════════════════════════════════════════════ -->
+    <g transform="translate(36, 68)">
+      <rect width="328" height="138" rx="16" fill="url(#clusterGlass)" stroke="#00D9FF" stroke-opacity="0.58" stroke-width="1.3"/>
+      <!-- Header bar -->
+      <rect x="14" y="14" width="28" height="28" rx="8" fill="#00D9FF" fill-opacity="0.14" stroke="#00D9FF" stroke-opacity="0.45"/>
+      <rect x="23" y="20" width="10" height="16" rx="2.5" fill="none" stroke="#00D9FF" stroke-width="1.5"/>
+      <line x1="26" y1="33" x2="30" y2="33" stroke="#00D9FF" stroke-width="1.4" stroke-linecap="round"/>
+      <text x="52" y="27" class="cl-hdr" fill="#00D9FF">A · MOBILE DEVELOPMENT</text>
+      <text x="52" y="42" class="cl-sub">Cross-Platform &amp; Native Integrations</text>
+      <!-- 4 Tech Chips (2x2 clean grid) -->
+      <rect x="14" y="56" width="144" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="28" cy="71" r="3" fill="#00D9FF"/><text x="40" y="75" class="chip-t">Flutter</text>
+      <rect x="170" y="56" width="144" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="184" cy="71" r="3" fill="#58A6FF"/><text x="196" y="75" class="chip-t">Dart</text>
+      <rect x="14" y="94" width="144" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="28" cy="109" r="3" fill="#3FB950"/><text x="40" y="113" class="chip-t">Android</text>
+      <rect x="170" y="94" width="144" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="184" cy="109" r="3" fill="#E6EDF3"/><text x="196" y="113" class="chip-t">iOS</text>
+      <!-- Connection Port Beacon -->
+      <circle cx="328" cy="72" r="4.5" fill="#00D9FF">
+        <animate attributeName="r" values="3.6;5.2;3.6" dur="2.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- ══════════════════════════════════════════════════════════════════ -->
+    <!-- B. BACKEND DEVELOPMENT (x: 836..1164, y: 68..206, w=328, h=138)    -->
+    <!-- ══════════════════════════════════════════════════════════════════ -->
+    <g transform="translate(836, 68)">
+      <rect width="328" height="138" rx="16" fill="url(#clusterGlass)" stroke="#3FB950" stroke-opacity="0.58" stroke-width="1.3"/>
+      <rect x="14" y="14" width="28" height="28" rx="8" fill="#3FB950" fill-opacity="0.14" stroke="#3FB950" stroke-opacity="0.45"/>
+      <!-- Server stack icon -->
+      <rect x="21" y="20" width="14" height="5" rx="1.2" fill="none" stroke="#3FB950" stroke-width="1.3"/>
+      <rect x="21" y="27" width="14" height="5" rx="1.2" fill="none" stroke="#3FB950" stroke-width="1.3"/>
+      <circle cx="32" cy="22.5" r="0.9" fill="#00D9FF"/><circle cx="32" cy="29.5" r="0.9" fill="#3FB950"/>
+      <text x="52" y="27" class="cl-hdr" fill="#3FB950">B · BACKEND DEVELOPMENT</text>
+      <text x="52" y="42" class="cl-sub">Scalable Server &amp; API Engineering</text>
+      <!-- 5 Tech Chips (Row 1: 3 chips, Row 2: 2 chips) -->
+      <rect x="14" y="56" width="94" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="26" cy="71" r="2.8" fill="#58A6FF"/><text x="36" y="75" class="chip-t">Python</text>
+      <rect x="116" y="56" width="96" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="128" cy="71" r="2.8" fill="#3FB950"/><text x="138" y="75" class="chip-t">Django</text>
+      <rect x="220" y="56" width="94" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="232" cy="71" r="2.8" fill="#3FB950"/><text x="242" y="75" class="chip-t">Node.js</text>
+
+      <rect x="14" y="94" width="144" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="28" cy="109" r="2.8" fill="#E6EDF3"/><text x="40" y="113" class="chip-t">Express.js</text>
+      <rect x="170" y="94" width="144" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="184" cy="109" r="2.8" fill="#F7DF1E"/><text x="196" y="113" class="chip-t">JavaScript</text>
+      <!-- Connection Port Beacon -->
+      <circle cx="0" cy="72" r="4.5" fill="#3FB950">
+        <animate attributeName="r" values="3.6;5.2;3.6" dur="2.7s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- ══════════════════════════════════════════════════════════════════ -->
+    <!-- C. DATABASE & STORAGE (x: 36..364, y: 274..412, w=328, h=138)      -->
+    <!-- ══════════════════════════════════════════════════════════════════ -->
+    <g transform="translate(36, 274)">
+      <rect width="328" height="138" rx="16" fill="url(#clusterGlass)" stroke="#A371F7" stroke-opacity="0.58" stroke-width="1.3"/>
+      <rect x="14" y="14" width="28" height="28" rx="8" fill="#A371F7" fill-opacity="0.14" stroke="#A371F7" stroke-opacity="0.45"/>
+      <!-- Database cylinder icon -->
+      <ellipse cx="28" cy="22" rx="6.5" ry="2.4" fill="none" stroke="#A371F7" stroke-width="1.4"/>
+      <path d="M 21.5,22 L 21.5,33 C 21.5,34.4 24.4,35.5 28,35.5 C 31.6,35.5 34.5,34.4 34.5,33 L 34.5,22" fill="none" stroke="#A371F7" stroke-width="1.4"/>
+      <text x="52" y="27" class="cl-hdr" fill="#A371F7">C · DATABASE &amp; STORAGE</text>
+      <text x="52" y="42" class="cl-sub">NoSQL, Relational &amp; Offline Persistence</text>
+      <!-- 4 Tech Chips -->
+      <rect x="14" y="56" width="144" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="28" cy="71" r="3" fill="#3FB950"/><text x="40" y="75" class="chip-t">MongoDB</text>
+      <rect x="170" y="56" width="144" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="184" cy="71" r="3" fill="#58A6FF"/><text x="196" y="75" class="chip-t">MySQL</text>
+      <rect x="14" y="94" width="144" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="28" cy="109" r="3" fill="#FFCA28"/><text x="40" y="113" class="chip-t">Firebase</text>
+      <rect x="170" y="94" width="144" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="184" cy="109" r="3" fill="#A371F7"/><text x="196" y="113" class="chip-t">Firestore·SQL</text>
+      <!-- Connection Port Beacon -->
+      <circle cx="328" cy="70" r="4.5" fill="#A371F7">
+        <animate attributeName="r" values="3.6;5.2;3.6" dur="2.9s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- ══════════════════════════════════════════════════════════════════ -->
+    <!-- D. API & INTEGRATION (x: 836..1164, y: 274..412, w=328, h=138)     -->
+    <!-- ══════════════════════════════════════════════════════════════════ -->
+    <g transform="translate(836, 274)">
+      <rect width="328" height="138" rx="16" fill="url(#clusterGlass)" stroke="#58A6FF" stroke-opacity="0.58" stroke-width="1.3"/>
+      <rect x="14" y="14" width="28" height="28" rx="8" fill="#58A6FF" fill-opacity="0.14" stroke="#58A6FF" stroke-opacity="0.45"/>
+      <!-- Code brackets icon -->
+      <path d="M 24,22 L 20.5,28 L 24,34 M 32,22 L 35.5,28 L 32,34 M 29.5,21.5 L 26.5,34.5" fill="none" stroke="#58A6FF" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="52" y="27" class="cl-hdr" fill="#58A6FF">D · API &amp; INTEGRATION</text>
+      <text x="52" y="42" class="cl-sub">Networking, Auth &amp; Real-Time Streams</text>
+      <!-- 6 Tech Chips (2 rows x 3) -->
+      <rect x="14" y="56" width="94" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="25" cy="71" r="2.6" fill="#00D9FF"/><text x="34" y="75" class="chip-t">REST APIs</text>
+      <rect x="116" y="56" width="96" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="127" cy="71" r="2.6" fill="#58A6FF"/><text x="136" y="75" class="chip-t">JSON·Dio</text>
+      <rect x="220" y="56" width="94" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="231" cy="71" r="2.6" fill="#FF6C37"/><text x="240" y="75" class="chip-t">Postman</text>
+
+      <rect x="14" y="94" width="94" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="25" cy="109" r="2.6" fill="#A371F7"/><text x="34" y="113" class="chip-t">JWT Auth</text>
+      <rect x="116" y="94" width="96" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="127" cy="109" r="2.6" fill="#3FB950"/><text x="136" y="113" class="chip-t">Socket.IO</text>
+      <rect x="220" y="94" width="94" height="30" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="231" cy="109" r="2.6" fill="#00D9FF"/><text x="240" y="113" class="chip-t">WebRTC</text>
+      <!-- Connection Port Beacon -->
+      <circle cx="0" cy="70" r="4.5" fill="#58A6FF">
+        <animate attributeName="r" values="3.6;5.2;3.6" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- ══════════════════════════════════════════════════════════════════ -->
+    <!-- E. DEVELOPMENT & INFRASTRUCTURE (x: 320..880, y: 458..562, w=560)  -->
+    <!-- ══════════════════════════════════════════════════════════════════ -->
+    <g transform="translate(320, 458)">
+      <rect width="560" height="104" rx="16" fill="url(#clusterGlass)" stroke="#00D9FF" stroke-opacity="0.52" stroke-width="1.3"/>
+      <rect x="14" y="13" width="26" height="26" rx="7" fill="#58A6FF" fill-opacity="0.14" stroke="#58A6FF" stroke-opacity="0.4"/>
+      <!-- Git branch glyph -->
+      <circle cx="23" cy="21" r="2" fill="none" stroke="#58A6FF" stroke-width="1.5"/>
+      <circle cx="23" cy="31" r="2" fill="none" stroke="#58A6FF" stroke-width="1.5"/>
+      <circle cx="31" cy="24" r="2" fill="none" stroke="#00D9FF" stroke-width="1.5"/>
+      <line x1="23" y1="23" x2="23" y2="29" stroke="#58A6FF" stroke-width="1.5"/>
+      <path d="M 23,28 C 23,25.5 31,27 31,26" fill="none" stroke="#00D9FF" stroke-width="1.4"/>
+      <text x="50" y="25" class="cl-hdr" fill="#E6EDF3">E · DEVELOPMENT &amp; INFRASTRUCTURE</text>
+      <text x="50" y="39" class="cl-sub">Tooling, Version Control, CI/CD &amp; Web Deployment</text>
+
+      <!-- 6 verified tool chips across single clean row -->
+      <rect x="14" y="54" width="70" height="32" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="26" cy="70" r="2.6" fill="#F05032"/><text x="36" y="74" class="chip-t">Git</text>
+      <rect x="92" y="54" width="84" height="32" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="104" cy="70" r="2.6" fill="#E6EDF3"/><text x="114" y="74" class="chip-t">GitHub</text>
+      <rect x="184" y="54" width="88" height="32" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="196" cy="70" r="2.6" fill="#58A6FF"/><text x="206" y="74" class="chip-t">VS Code</text>
+      <rect x="280" y="54" width="106" height="32" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="292" cy="70" r="2.6" fill="#3FB950"/><text x="302" y="74" class="chip-t">Android St.</text>
+      <rect x="394" y="54" width="72" height="32" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="406" cy="70" r="2.6" fill="#58A6FF"/><text x="416" y="74" class="chip-t">Xcode</text>
+      <rect x="474" y="54" width="72" height="32" rx="8" fill="#0D1117" stroke="#30363D"/><circle cx="486" cy="70" r="2.6" fill="#A371F7"/><text x="496" y="74" class="chip-t">CI/CD</text>
+
+      <!-- Top Connection Port Beacon -->
+      <circle cx="280" cy="0" r="4.5" fill="#00D9FF">
+        <animate attributeName="r" values="3.6;5.2;3.6" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- ═══ BOTTOM TELEMETRY FOOTER BAR ═══ -->
+    <rect x="0" y="582" width="1200" height="38" fill="#090D16" fill-opacity="0.9"/>
+    <line x1="0" y1="582" x2="1200" y2="582" stroke="#30363D" stroke-width="1"/>
+    <text x="600" y="605" class="foot-t" text-anchor="middle">
+      Mobile (Flutter · Dart)  ⇄  Backend (Python · Django · Node.js · Express)  ⇄  Data (MongoDB · MySQL · Firebase)  ⇄  APIs &amp; CI/CD
+    </text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="618.5" rx="21.5" fill="none" stroke="url(#nFrame)" stroke-width="1.5"/>
+  </g>
+</svg>
